@@ -170,7 +170,7 @@ fn run_darktide_executable() -> io::Result<()> {
             "--ini",
             "settings",
             "--backend-auth-service-url",
-            "https://bsp-auth-prod.atoma.cloud",
+            "https://login.shr-prod-identity.fatshark.services",
             "--backend-title-service-url",
             "https://bsp-td-prod.atoma.cloud",
         ])
